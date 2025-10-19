@@ -83,12 +83,8 @@ WSGI_APPLICATION = 'product_catalog.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME' : env('DB_NAME'),
-        'USER' : env('DB_USERS'),
-        'PASSWORD' : env('DB_PASSWORD'),
-        'HOST' : env('DB_HOST'),
-        'PORT' : env('DB_PORT'),
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': 'db.sqlite3',
     }
 }
 
